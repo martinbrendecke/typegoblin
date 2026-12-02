@@ -23,6 +23,14 @@ body {
 /*      typefaces      */
 
 @font-face {
+    font-family: 'gobelin';
+    src: url('/fonts/gobelin_20260714.woff2') format('woff2');
+    font-weight: 0;
+    font-style: normal;
+    font-feature-settings: 'calt';
+}
+
+@font-face {
     font-family: 'TextThin';
     src: url('/fonts/TariselText-260518Thin.woff2') format('woff2');
     font-weight: 0;
@@ -126,8 +134,24 @@ body {
 }
 
 @font-face {
-    font-family: 'Psalicorne';
-    src: url('/fonts/Psalicorne_v1-0.woff2') format('woff2');
+    font-family: 'Psalicorne-p';
+    src: url('/fonts/PsalicornePrescissa_1-1.woff2') format('woff2');
+/*    font-weight: normal;*/
+    font-weight: 0;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Psalicorne-o';
+    src: url('/fonts/PsalicorneOrnata_1-1.woff2') format('woff2');
+/*    font-weight: normal;*/
+    font-weight: 0;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Psalicorne-v';
+    src: url('/fonts/PsalicorneVersals_1-1.woff2') format('woff2');
 /*    font-weight: normal;*/
     font-weight: 0;
     font-style: normal;
@@ -165,12 +189,11 @@ a:active {
 }
 
 h1 {
-	font-family: HybridRegular, serif;
-    font-size: 50px;
+	font-family: gobelin, serif;
+    font-size: 100px;
     line-height: 50px;
     font-weight: 100;
-    letter-spacing: -.04vw;
-    margin: 0 0 40px 0;
+    margin: 0 0 60px 0;
     text-justify: center;
 }
 
@@ -372,7 +395,7 @@ button:active {
     left: -2vw;
     font-family: Gnarthex;
     font-size: 14vw;
-    line-height: 100%;
+    line-height: 103%;
     width: 104%;
 }
 
@@ -381,14 +404,16 @@ button:active {
 }
 
 .indexPsali {
-    font-family: Psalicorne;
+    font-family: Psalicorne-p;
     font-size: 14vw;
     line-height: 110%;
+    width: 102%;
     margin: 0 8px;
 }
 
 .indexPsali:hover{
-  font-feature-settings: "ss01" 1;
+    font-family: Psalicorne-o;
+    font-feature-settings: "ss01" 1;
 }
 
 
@@ -420,7 +445,7 @@ button:active {
     }
     
     .indexGnar:hover {
-      font-feature-settings:         "ss01" 0;
+      font-feature-settings: "ss01" 0;
     }
     
     .indexPsali {
@@ -430,7 +455,7 @@ button:active {
     }
 
     .indexPsali:hover {
-      font-feature-settings:         "ss01" 0;
+      font-feature-settings: "ss01" 0;
     }
     
     .indexTari, .indexFusti, .indexGnar, .indexPsali {
@@ -505,7 +530,7 @@ textarea {
     appearance: none;
     box-sizing: border-box;
     margin: 0;
-    padding: 0 !important;
+    padding: 0;
     border: none;
     border-radius: 0;
     width: 100%;
@@ -520,10 +545,6 @@ textarea {
 
 textarea:focus {
     outline: none;
-}
-
-.tarisel {
-    font-family: Tarisel, textRegular, serif;
 }
 
 .tariselLight {
@@ -573,14 +594,34 @@ textMedium, serif;
     line-height: 120%;
 }
 
+.pspace {
+    width: 120%;
+}
+
 .psalicorne {
-    font-family: Psalicorne, textRegular, serif;
-    line-height: 100%;
+    font-family: Psalicorne-p, textRegular, serif;
+    line-height: 110%;
     font-size: 180px;
+    padding: 0 4px;
+}
+
+.psalicorne-o {
+    font-family: Psalicorne-o, textRegular, serif;
+    line-height: 110%;
+    font-size: 180px;
+    padding: 0 4px;
+}
+
+.psalicorne-v {
+    font-family: Psalicorne-v, textRegular, serif;
+    line-height: 110%;
+    font-size: 180px;
+    padding: 0 4px;
 }
 
 .bigboy {
     font-size: 140px;
+    text-align: center;
 }
 
 
@@ -589,7 +630,7 @@ textMedium, serif;
 @media (max-width: 500px){
     textarea{
         font-size: 10vw;
-        padding: 0 !important;
+        padding: 0;
     }
     
     .bigboy{
@@ -724,6 +765,10 @@ footer {
     border-top: 2px solid #00FF00;
 }
 
+footer a {
+    line-height: 2;
+}
+
 
 /*  spacing and margins  */
 
@@ -746,6 +791,12 @@ footer {
 .button-box {
     flex-direction: row;
     justify-content: flex-start;
+    margin-top: 40px;
+}
+
+.button-box-center {
+    flex-direction: row;
+    justify-content: center;
     margin-top: 40px;
 }
 
@@ -776,17 +827,6 @@ footer {
 
 .column {
     max-width: 640px;
-}
-
-
-/*  kerning pairs  */
-
-.y_p {
-    letter-spacing: -2px;
-}
-
-.g_o_b {
-    letter-spacing: -1.1px;
 }
 
 
