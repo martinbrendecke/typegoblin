@@ -725,6 +725,28 @@ textMedium, serif;
 	}
 }
 
+.ca {
+    width: 18vw;
+    position: absolute;
+    top: 30vw;
+    right: 14vw;
+    z-index: 6;
+	animation: float5 5s ease-in-out infinite;
+}
+
+
+@keyframes float5 {
+	0% {
+		transform: rotate(2deg);
+	}
+	50% {
+		transform: translate(.3vw, -2vw) rotate(-2deg);
+	}
+	100% {
+		transform: rotate(2deg);
+	}
+}
+
 
 /*      T-bone mobile      */
 
@@ -747,6 +769,12 @@ textMedium, serif;
         width: 40vw;
         top: 21vw;
         right: 12vw;
+    }
+
+    .ca{
+        width: 36vw;
+        top: 50vw;
+        right: ;
     }
     
     
